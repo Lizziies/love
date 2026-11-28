@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Küstenflair Sellin</title>
+  <meta name="description" content="Küstenflair – Ferienwohnung im Haus Waldidyll in Sellin auf Rügen. 85 m², bis zu 6 Gäste, Sauna, Terrasse und täglicher Eintritt in die Bade- & Erlebniswelt AHOI.">
+  <meta name="theme-color" content="#12325a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='26' r='12' fill='%23f6b73c'/%3E%3Cpath d='M4 44c7-6 14-6 21 0s14 6 21 0 11-5 14-3v19H4z' fill='%233fa7b5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+  <a class="brand" href="#top" aria-label="Küstenflair – nach oben">
+    <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="19" r="9" fill="var(--sun)"/>
+      <g stroke="var(--sun)" stroke-width="2.4" stroke-linecap="round">
+        <path d="M24 3v4M10.5 8.5l2.8 2.8M37.5 8.5l-2.8 2.8M5 19h4M39 19h4"/>
+      </g>
+      <path d="M2 34c5.5-4.5 11-4.5 16.5 0s11 4.5 16.5 0 9-4 11-2.5" fill="none" stroke="var(--sea)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M2 42c5.5-4.5 11-4.5 16.5 0s11 4.5 16.5 0 9-4 11-2.5" fill="none" stroke="var(--sea)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    </svg>
+    <span class="brand-text">
+      <span class="brand-name">Küstenflair</span>
+      <span class="brand-sub">Haus Waldidyll · Sellin</span>
+    </span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Hauptnavigation">
+    <a href="#wohnung">Wohnung</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#ahoi">AHOI</a>
+    <a href="#lage">Lage</a>
+    <a href="#tipps">Ausflüge</a>
+    <a class="btn btn-small" href="#planer">Urlaub planen</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <svg class="hero-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#bfe3ee"/>
+          <stop offset=".55" stop-color="#f3e9d6"/>
+          <stop offset="1" stop-color="#fbd9a6"/>
+        </linearGradient>
+        <radialGradient id="sunGlow">
+          <stop offset="0" stop-color="#ffe7a8" stop-opacity=".95"/>
+          <stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="seaFar" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6fc1cc"/><stop offset="1" stop-color="#3fa7b5"/>
+        </linearGradient>
+        <linearGradient id="seaNear" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2c8fa0"/><stop offset="1" stop-color="#1d6f86"/>
+        </linearGradient>
+        <linearGradient id="veil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbf8f2" stop-opacity=".75"/><stop offset=".5" stop-color="#fbf8f2" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="1440" height="900" fill="url(#sky)"/>
+      <circle class="sun-glow" cx="900" cy="420" r="260" fill="url(#sunGlow)"/>
+      <circle class="sun" cx="900" cy="420" r="78" fill="#f6b73c"/>
+      <g class="clouds" fill="#fff" opacity=".85">
+        <g class="cloud c1"><ellipse cx="640" cy="150" rx="90" ry="26"/><ellipse cx="690" cy="130" rx="60" ry="30"/><ellipse cx="600" cy="138" rx="46" ry="22"/></g>
+        <g class="cloud c2"><ellipse cx="760" cy="120" rx="70" ry="20"/><ellipse cx="800" cy="104" rx="44" ry="22"/></g>
+        <g class="cloud c3"><ellipse cx="1260" cy="230" rx="80" ry="22"/><ellipse cx="1300" cy="212" rx="50" ry="24"/></g>
+      </g>
+      <g class="gulls" fill="none" stroke="#12325a" stroke-width="3" stroke-linecap="round" opacity=".7">
+        <path class="gull g1" d="M1000 270q12-12 24 0q12-12 24 0"/>
+        <path class="gull g2" d="M1060 230q9-9 18 0q9-9 18 0"/>
+        <path class="gull g3" d="M1180 330q10-10 20 0q10-10 20 0"/>
+      </g>
+      <!-- Meer -->
+      <path d="M0 600 H1440 V900 H0Z" fill="url(#seaFar)"/>
+      <g class="wave w1"><path d="M-400 640 q60-18 120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0 V900 H-400Z" fill="#59b5c1"/></g>
+      <g class="wave w2"><path d="M-400 700 q80-22 160 0t160 0t160 0t160 0t160 0t160 0t160 0t160 0t160 0t160 0t160 0t160 0t160 0 V900 H-400Z" fill="url(#seaNear)" opacity=".9"/></g>
+      <!-- Seebrücke -->
+      <g class="pier" fill="#12325a" transform="matrix(-1 0 0 1 1440 0)">
+        <rect x="140" y="592" width="520" height="8" rx="2"/>
+        <g opacity=".85"><rect x="160" y="600" width="5" height="40"/><rect x="240" y="600" width="5" height="40"/><rect x="320" y="600" width="5" height="40"/><rect x="400" y="600" width="5" height="40"/><rect x="480" y="600" width="5" height="40"/><rect x="560" y="600" width="5" height="40"/><rect x="640" y="600" width="5" height="40"/></g>
+        <path d="M560 592 v-34 l36-20 36 20 v34Z"/>
+        <path d="M570 558 h52" stroke="#f3e9d6" stroke-width="3"/>
+      </g>
+      <!-- Wald rechts -->
+      <g fill="#2f5d4a" transform="matrix(-1 0 0 1 1440 0)">
+        <path d="M0 520 C80 470 160 480 220 520 C260 470 330 460 380 520 L400 760 L0 760Z"/>
+        <g fill="#24493a">
+          <path d="M40 760 L90 520 L140 760Z"/><path d="M120 760 L175 470 L230 760Z"/><path d="M210 760 L255 540 L300 760Z"/><path d="M-20 760 L20 560 L60 760Z"/><path d="M280 760 L320 580 L360 760Z"/>
+        </g>
+      </g>
+      <rect width="1440" height="900" fill="url(#veil)"/>
+      <!-- Strand vorne -->
+      <path d="M0 800 C300 770 600 790 900 800 S1300 812 1440 790 V900 H0Z" fill="#f4e6c8"/>
+      <g class="wave w3"><path d="M-400 806 q50-10 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/></g>
+      <!-- Strandkorb -->
+      <g transform="translate(720 762)">
+        <path d="M0 60 V18 Q0 0 22 0 H70 Q92 0 92 18 V60Z" fill="#f3f0e8"/>
+        <path d="M8 60 V22 Q8 8 24 8 H68 Q84 8 84 22 V60Z" fill="#3fa7b5"/>
+        <g fill="#fff"><rect x="18" y="8" width="8" height="52"/><rect x="42" y="8" width="8" height="52"/><rect x="66" y="8" width="8" height="52"/></g>
+        <rect x="-4" y="56" width="100" height="10" rx="3" fill="#c8a67a"/>
+      </g>
+    </svg>
+
+    <div class="hero-inner">
+      <p class="eyebrow">Ferienwohnung auf Rügen</p>
+      <h1>Zwischen Buchenwald<br><em>&amp; Ostsee.</em></h1>
+      <p class="lead">Küstenflair im Haus Waldidyll: 85&nbsp;m² zum Durchatmen, eine eigene Sauna im Haus und nur rund 300&nbsp;Meter bis zum Strand von Sellin.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#planer">Urlaub planen</a>
+        <a class="btn btn-ghost" href="#wohnung">Wohnung entdecken</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAKTEN -->
+  <section class="facts" aria-label="Die wichtigsten Fakten">
+    <div class="fact"><strong data-count="85">85</strong><span>m² Wohnfläche</span></div>
+    <div class="fact"><strong data-count="6">6</strong><span>Gäste max.</span></div>
+    <div class="fact"><strong data-count="2">2</strong><span>Schlafzimmer</span></div>
+    <div class="fact"><strong>~<span data-count="300">300</span></strong><span>m zum Strand</span></div>
+    <div class="fact fact-rating"><strong>4,9</strong><span><span class="stars" aria-label="4,9 von 5 Sternen">★★★★★</span> 18 Bewertungen</span></div>
+  </section>
+
+  <!-- WOHNUNG -->
+  <section class="section" id="wohnung">
+    <div class="split">
+      <div class="reveal">
+        <p class="eyebrow">Willkommen</p>
+        <h2>Ankommen, Schuhe aus, Meer an.</h2>
+        <p>Große Fensterfronten, helles Holz und Farben wie an einem Sommertag an der Ostsee. Im Küstenflair sitzt man morgens mit Blick ins Grüne am Esstisch, und abends liegt man nach der Sauna auf der Couch und hört den Wind in den Bäumen.</p>
+        <p>Die Wohnung bietet Platz für bis zu sechs Personen: zwei Schlafzimmer, ein Bad, ein extra Gäste-WC und einen offenen Wohn- und Essbereich, der direkt auf die Terrasse führt. Ideal für Familien oder Freunde, die zusammen Urlaub machen und trotzdem Platz für sich haben möchten.</p>
+        <ul class="rooms">
+          <li><span>Wohnen &amp; Essen</span><span>offen, mit Smart-TV</span></li>
+          <li><span>Küche</span><span>komplett ausgestattet</span></li>
+          <li><span>Schlafzimmer</span><span>2</span></li>
+          <li><span>Bad + Gäste-WC</span><span>1 + 1</span></li>
+          <li><span>Terrasse</span><span>mit Grill</span></li>
+        </ul>
+      </div>
+      <figure class="feature-photo reveal" data-photo="wohnzimmer">
+        <img src="bilder/wohnzimmer.jpg" alt="Heller Wohn- und Essbereich der Ferienwohnung Küstenflair" loading="lazy">
+        <figcaption>Wohn- &amp; Essbereich</figcaption>
+      </figure>
+    </div>
+
+    <div class="amenities">
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26h20M8 26V12l8-6 8 6v14"/><path d="M12 20c1-1.5 2-1.5 3 0s2 1.5 3 0 2-1.5 3 0M13 14q1-2 0-4M19 14q1-2 0-4"/></svg>
+        <h3>Sauna im Haus</h3>
+        <p>Aufwärmen nach dem Strandspaziergang, auch im Winter.</p>
+      </article>
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22c3-2 5-2 8 0s5 2 8 0 5-2 8 0M4 27c3-2 5-2 8 0s5 2 8 0 5-2 8 0"/><circle cx="16" cy="10" r="4"/><path d="M16 14v4"/></svg>
+        <h3>AHOI inklusive</h3>
+        <p>Täglicher Eintritt in die Bade- &amp; Erlebniswelt Sellin.</p>
+      </article>
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14h24M6 14v12M26 14v12M4 26h24"/><path d="M8 14 10 6h12l2 8"/></svg>
+        <h3>Eigene Terrasse</h3>
+        <p>Frühstück im Freien, abends grillen im Grünen.</p>
+      </article>
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="5" width="13" height="22" rx="2"/><path d="M20 12h3a2 2 0 0 1 2 2v7a2 2 0 0 0 4 0v-9l-3-3M14 10l-3 6h5l-3 6"/></svg>
+        <h3>E-Ladestation</h3>
+        <p>Das Elektroauto lädt, während ihr am Strand seid.</p>
+      </article>
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 22V15l3-6h16l3 6v7M5 22h22M5 22v3M27 22v3"/><circle cx="10" cy="18" r="1.5"/><circle cx="22" cy="18" r="1.5"/></svg>
+        <h3>2 Parkplätze</h3>
+        <p>Direkt vor dem Haus, kein Suchen in der Saison.</p>
+      </article>
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 13a16 16 0 0 1 22 0M9 17a10 10 0 0 1 14 0M13 21a4 4 0 0 1 6 0"/><circle cx="16" cy="25" r="1.5"/></svg>
+        <h3>WLAN &amp; Smart-TV</h3>
+        <p>Für Regentage, Filmabende und die Urlaubsfotos.</p>
+      </article>
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 14h20a10 10 0 0 1-20 0ZM10 24l-3 4M22 24l3 4M16 24v4"/><path d="M12 10q2-3 0-6M17 10q2-3 0-6M22 10q2-3 0-6"/></svg>
+        <h3>Grill</h3>
+        <p>Fischbrötchen kann jeder, Grillabend ist Küstenflair.</p>
+      </article>
+      <article class="amenity reveal">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 27c2-7 4-11 7-14M13 13c-4 0-6-3-6-7 4 0 7 2 7 6M13 13c1-5 5-8 10-8 0 5-3 9-9 9M18 27c1-4 3-7 6-9 2 2 2 6 0 9"/></svg>
+        <h3>Ruhig im Grünen</h3>
+        <p>Waldidyll heißt Vogelgezwitscher statt Straßenlärm.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="section section-sand" id="galerie">
+    <div class="section-head reveal">
+      <p class="eyebrow">Galerie</p>
+      <h2>Einmal umschauen, bitte.</h2>
+      <p>Klick auf ein Bild, um es groß anzusehen.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- AHOI -->
+  <section class="ahoi" id="ahoi">
+    <svg class="ahoi-waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 60 C240 0 480 120 720 60 S1200 0 1440 60 V0 H0Z" fill="var(--sand)"/>
+    </svg>
+    <div class="ahoi-inner">
+      <div class="ahoi-badge reveal" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
+          <circle cx="60" cy="60" r="58" fill="var(--sun)"/>
+          <text font-size="11" font-weight="700" letter-spacing="2.6" fill="var(--navy)"><textPath href="#circ">TÄGLICH · INKLUSIVE · TÄGLICH · INKLUSIVE ·</textPath></text>
+          <path d="M34 66c4-3 8-3 13 0s9 3 13 0 9-3 13 0 9 3 13 0M34 76c4-3 8-3 13 0s9 3 13 0 9-3 13 0 9 3 13 0" fill="none" stroke="var(--navy)" stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="60" cy="50" r="7" fill="var(--navy)"/>
+        </svg>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow eyebrow-light">Das gibt's on top</p>
+        <h2>Bade- &amp; Erlebniswelt AHOI – jeden Tag inklusive.</h2>
+        <p>Ostsee zu kalt? Regen? Egal. Als Gast im Küstenflair habt ihr während eures Aufenthalts täglich freien Eintritt in die Bade- &amp; Erlebniswelt AHOI in Sellin. Den Transponder bekommt ihr bei der Anreise, danach heißt es nur noch: Badesachen einpacken.</p>
+        <a class="btn btn-sun" href="#planer">Wie viele Badetage habe ich?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANER -->
+  <section class="section" id="planer">
+    <div class="section-head reveal">
+      <p class="eyebrow">Urlaubsplaner</p>
+      <h2>Wie viel Küstenflair passt in euren Urlaub?</h2>
+      <p>Reisezeitraum und Gäste eintragen, wir rechnen den Rest aus. Verfügbarkeit und Buchung laufen über Seewind Ferienwohnungen.</p>
+    </div>
+    <div class="planner reveal">
+      <form class="planner-form" id="plannerForm" onsubmit="return false">
+        <label>Anreise<input type="date" id="arrive" required></label>
+        <label>Abreise<input type="date" id="depart" required></label>
+        <div class="guests">
+          <span>Gäste</span>
+          <div class="stepper">
+            <button type="button" id="guestMinus" aria-label="Einen Gast weniger">−</button>
+            <output id="guestCount" aria-live="polite">2</output>
+            <button type="button" id="guestPlus" aria-label="Einen Gast mehr">+</button>
+          </div>
+        </div>
+      </form>
+      <div class="planner-result" id="plannerResult" aria-live="polite">
+        <div class="stat"><strong id="rNights">7</strong><span>Nächte am Meer</span></div>
+        <div class="stat"><strong id="rAhoi">8</strong><span>AHOI-Badetage inklusive</span></div>
+        <div class="stat"><strong id="rSauna">∞</strong><span>Saunagänge möglich</span></div>
+        <div class="stat"><strong id="rWalk">4,8</strong><span>km Strandweg, wenn ihr jeden Tag einmal hin- und zurücklauft</span></div>
+        <p class="planner-note" id="rNote">Perfekt: Eine Woche ist genau richtig für Rügen.</p>
+        <a class="btn" id="bookLink" href="https://www.seewind-ferienwohnungen.de/objekt/haus-waldidyll-kuestenflair.html" target="_blank" rel="noopener">Verfügbarkeit bei Seewind prüfen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAGE -->
+  <section class="section section-sand" id="lage">
+    <div class="split split-reverse">
+      <div class="reveal">
+        <p class="eyebrow">Lage</p>
+        <h2>Mitten im Ostseebad Sellin.</h2>
+        <p>Das Haus Waldidyll liegt ruhig am Waldrand, und trotzdem seid ihr in wenigen Minuten zu Fuß am Strand. Sellin ist eines der schönsten Seebäder Rügens: Bäderarchitektur, die berühmte Seebrücke und kilometerlanger feiner Sandstrand.</p>
+        <address>
+          <strong>Haus Waldidyll · Küstenflair</strong><br>
+          Am Sportplatz 5<br>
+          18586 Ostseebad Sellin
+        </address>
+        <a class="btn btn-ghost" href="https://www.openstreetmap.org/search?query=Am%20Sportplatz%205%2C%2018586%20Sellin" target="_blank" rel="noopener">Auf der Karte öffnen</a>
+      </div>
+      <div class="route reveal" aria-label="Weg von der Wohnung zum Strand">
+        <svg viewBox="0 0 420 420" aria-hidden="true">
+          <rect width="420" height="420" rx="28" fill="#fff"/>
+          <path d="M0 300 C120 270 260 330 420 290 V420 H0Z" fill="#cdeaee"/>
+          <path d="M0 330 C120 300 260 360 420 320" fill="none" stroke="#3fa7b5" stroke-width="3" opacity=".6"/>
+          <path d="M0 270 C120 240 260 300 420 262" fill="none" stroke="#f4e6c8" stroke-width="22"/>
+          <g fill="#2f5d4a" opacity=".85">
+            <circle cx="60" cy="80" r="26"/><circle cx="100" cy="60" r="22"/><circle cx="40" cy="130" r="20"/><circle cx="330" cy="70" r="24"/><circle cx="370" cy="110" r="20"/><circle cx="300" cy="120" r="16"/>
+          </g>
+          <path class="route-path" d="M150 120 C170 170 240 170 250 200 S260 250 270 262" fill="none" stroke="#12325a" stroke-width="4" stroke-dasharray="8 9" stroke-linecap="round"/>
+          <g transform="translate(126 82)">
+            <path d="M0 24 L24 4 L48 24 V54 H0Z" fill="#12325a"/>
+            <rect x="18" y="34" width="12" height="20" fill="#f6b73c"/>
+          </g>
+          <g transform="translate(270 262)"><circle r="12" fill="#f6b73c"/><circle r="5" fill="#12325a"/></g>
+          <text x="150" y="160" font-size="15" font-weight="700" fill="#12325a" font-family="Manrope, sans-serif" text-anchor="middle">Küstenflair</text>
+          <text x="300" y="236" font-size="15" font-weight="700" fill="#12325a" font-family="Manrope, sans-serif">Strand</text>
+          <g transform="translate(210 380)">
+            <rect x="-62" y="-20" width="124" height="34" rx="17" fill="#12325a"/>
+            <text y="2" font-size="15" font-weight="700" fill="#fff" font-family="Manrope, sans-serif" text-anchor="middle">ca. 300 m</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPPS -->
+  <section class="section" id="tipps">
+    <div class="section-head reveal">
+      <p class="eyebrow">Ausflugstipps</p>
+      <h2>Rügen ist größer, als man denkt.</h2>
+      <p>Unsere Lieblingsziele rund um Sellin, für Sonnentage und für die anderen.</p>
+    </div>
+    <div class="tips">
+      <article class="tip reveal">
+        <span class="tip-tag">Sellin</span>
+        <h3>Seebrücke Sellin</h3>
+        <p>Das Wahrzeichen des Ortes. Am schönsten früh morgens, wenn noch niemand da ist, oder zum Sonnenuntergang.</p>
+      </article>
+      <article class="tip reveal">
+        <span class="tip-tag">Nostalgie</span>
+        <h3>Rasender Roland</h3>
+        <p>Die dampfende Schmalspurbahn hält direkt in Sellin und tuckert gemütlich nach Binz oder Göhren.</p>
+      </article>
+      <article class="tip reveal">
+        <span class="tip-tag">Wandern</span>
+        <h3>Jagdschloss Granitz</h3>
+        <p>Mitten im Buchenwald zwischen Sellin und Binz. Vom Turm aus sieht man über halb Rügen.</p>
+      </article>
+      <article class="tip reveal">
+        <span class="tip-tag">Natur</span>
+        <h3>Kreidefelsen &amp; Königsstuhl</h3>
+        <p>Weiße Klippen im Nationalpark Jasmund, ein Muss auf jeder Rügen-Reise.</p>
+      </article>
+      <article class="tip reveal">
+        <span class="tip-tag">Bummeln</span>
+        <h3>Strandpromenade Binz</h3>
+        <p>Weiße Villen und Cafés: Zu Fuß am Strand entlang oder mit dem Rad über den Hochuferweg.</p>
+      </article>
+      <article class="tip reveal">
+        <span class="tip-tag">Weit draußen</span>
+        <h3>Kap Arkona</h3>
+        <p>Die Nordspitze der Insel mit Leuchttürmen, Steilküste und unendlich viel Himmel.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- BEWERTUNG -->
+  <section class="review-band">
+    <div class="review-inner reveal">
+      <div class="score"><span>4,9</span><small>von 5</small></div>
+      <div>
+        <p class="stars stars-big" aria-label="4,9 von 5 Sternen">★★★★★</p>
+        <h2>„Sehr gut“: Das sagen unsere Gäste.</h2>
+        <p>18 Bewertungen bei Seewind Ferienwohnungen. Lest selbst, warum Gäste immer wieder kommen.</p>
+        <a class="btn btn-sun" href="https://www.seewind-ferienwohnungen.de/objekt/haus-waldidyll-kuestenflair.html" target="_blank" rel="noopener">Bewertungen lesen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="section-head reveal">
+      <p class="eyebrow">Gut zu wissen</p>
+      <h2>Häufige Fragen</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Wie funktioniert der Eintritt ins AHOI?</summary>
+        <p>Bei der Anreise erhaltet ihr einen Transponder. Damit habt ihr während eures Aufenthalts täglich freien Eintritt in die Bade- &amp; Erlebniswelt AHOI in Sellin.</p>
+      </details>
+      <details>
+        <summary>Wo kann ich parken?</summary>
+        <p>Zur Wohnung gehören zwei Stellplätze direkt vor dem Haus. Eine Ladestation für E-Autos ist ebenfalls vorhanden.</p>
+      </details>
+      <details>
+        <summary>Wie weit ist es zum Strand?</summary>
+        <p>Rund 300 Meter, also ein paar Minuten zu Fuß. Badetuch unter den Arm und los.</p>
+      </details>
+      <details>
+        <summary>Gibt es WLAN?</summary>
+        <p>Ja, WLAN und ein Smart-TV sind vorhanden.</p>
+      </details>
+      <details>
+        <summary>Wie buche ich?</summary>
+        <p>Die Vermietung läuft über Seewind Ferienwohnungen auf Rügen. Dort seht ihr freie Termine und aktuelle Preise und könnt direkt buchen.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">Küstenflair</p>
+      <p>Ferienwohnung im Haus Waldidyll<br>Am Sportplatz 5 · 18586 Ostseebad Sellin · Rügen</p>
+    </div>
+    <div>
+      <p>Vermietung &amp; Buchung über<br><a href="https://www.seewind-ferienwohnungen.de/objekt/haus-waldidyll-kuestenflair.html" target="_blank" rel="noopener">Seewind Ferienwohnungen auf Rügen</a></p>
+    </div>
+  </div>
+  <p class="footer-love">Mit <a href="../" aria-label="Zum Herz">♥</a> für Mama &amp; Papa gemacht</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Bildansicht">
+  <button class="lb-close" id="lbClose" aria-label="Schließen">×</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Vorheriges Bild">‹</button>
+  <figure><div class="lb-media" id="lbMedia"></div><figcaption id="lbCaption"></figcaption></figure>
+  <button class="lb-next" id="lbNext" aria-label="Nächstes Bild">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
